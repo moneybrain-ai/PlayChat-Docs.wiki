@@ -1,5 +1,5 @@
 # 목차
-* 시작하기
+## 시작하기
 	*	어떤 챗봇을 원하세요?(What kind of Chatbot do you want?)
 		*	대화 셋
 		*	대화 시나리오

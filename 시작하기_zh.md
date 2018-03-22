@@ -37,9 +37,9 @@ PlayChat以聊天机器人用户的问题和聊天机器人的回答为基本单
 ### 制作聊天机器人  
 按照以下步骤创建聊天机器人。
 
-1. 如果您还没有PlayChat账号，请先进行注册。如果您已经有了PlayChat账号，请登录。
+1. 如果您还没有PlayChat账号，请先进行注册。如果您已经有了PlayChat账号，请登录。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/3.png)![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/4.png)
-2. 在"聊天机器人管理"画面选择"创建聊天机器人"->"空白机器人"。
+2. 在"聊天机器人管理"画面选择"创建聊天机器人"->"空白机器人"。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/5.png)
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/6.png)
 3. 输入需要填写的项。
@@ -69,7 +69,7 @@ PlayChat以聊天机器人用户的问题和聊天机器人的回答为基本单
 >    * 聊天机器人回答分析 - 显示了聊天机器人用户的输入值和哪些数据能匹配，以及聊天机器人是否给出了回答。
 
 ### 学习多对多对话模块
-按照以下步骤让聊天机器人学习由多个问题和多个回答连接成的对话模考。
+按照以下步骤让聊天机器人学习由多个问题和多个回答连接成的对话模考。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/1.png)
 
 1. 在问题栏中输入聊天机器人用户可能会问到的问题，通过点击问题栏下方的"+"按钮来增加多个问题。
@@ -78,12 +78,12 @@ PlayChat以聊天机器人用户的问题和聊天机器人的回答为基本单
 
 > 测试
 >1.	您现在可以试着在页面右侧的测试对话框中输入您之前添加过的问题中的任何一个。当一个对话模块有多个问题时，这多个问题都通过一个对话模块来进行处理。
->2.	当一个对话模块有多个回答时，聊天机器人用户的输入值和这个对话模块的问题相匹配的话，聊天机器人就会随机给出这多个回答中的一个。
+>2.	当一个对话模块有多个回答时，聊天机器人用户的输入值和这个对话模块的问题相匹配的话，聊天机器人就会随机给出这多个回答中的一个。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/13.png)
 
 ### 上传对话集
 虽然可以通过将对话模块一个一个输入让聊天机器人学习，但是为了方便也可以一次性通过上传对话集(对个对话模块)的方式来让聊天机器人学习。
-> 请注意上传的对话集文件必须是Excel文件，并且有着要求的格式。
+> 请注意上传的对话集文件必须是Excel文件，并且有着要求的格式。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/14.png)
 
 按照以下步骤让聊天机器人学习对话集。
@@ -94,7 +94,7 @@ PlayChat以聊天机器人用户的问题和聊天机器人的回答为基本单
 4. 然后点击"选择文件"按钮来上传文件。
 
 >参考事项
->* 上传的文件会以新的对话集保存起来，然后要将相应对话集后的"启用"打开才可以开始应用这个对话集。
+>* 上传的文件会以新的对话集保存起来，然后要将相应对话集后的"启用"打开才可以开始应用这个对话集。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/15.png)
 >* 可以在测试对话窗口可以测试新的对话集是否正确学习。
 
@@ -192,7 +192,7 @@ PlayChat以聊天机器人用户的问题和聊天机器人的回答为基本单
 >1. 开始爬虫 - 输入"开始爬虫"时，聊天机器人会回复让用户输入想要爬的网页地址。
 >2. 输入网页地址 - 正确输入网页地址时，聊天机器人会回复让用户输入网页的选择器。
 >3. 输入选择器 - 输入了选择器时，聊天机器人会问用户是否进行爬虫。
->4. 进行爬虫 - 当输入"开始"时，聊天机器人会回复给用户爬虫结果。
+>4. 进行爬虫 - 当输入"开始"时，聊天机器人会回复给用户爬虫结果。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/18.png)
 
 现在基本上完成了能实现爬虫功能的场景对话，那么接下来让我们一起去看看当用户输入的网页地址不正确时，让用户重新输入的方法。
@@ -206,7 +206,7 @@ PlayChat以聊天机器人用户的问题和聊天机器人的回答为基本单
 	*	用户输入 - if(true)
 	*	聊天机器人回答 - 请重新输入正确格式的网站地址。
 2. 在聊天机器人回答中选择控制对话走向 -> 再次提问。
-3. 点击"保存"按钮。
+3. 点击"保存"按钮。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/19.png)
 
 卡片的执行是从最上面的子女卡片开始依次往下判断是否匹配的，因此当用户输入的值和最上面的子女卡片的用户输入值不匹配时，就开始判断下一个子女卡片是否匹配。重新输入网页地址卡片的用户输入是if(true)，所以无论用户输入是什么这个卡片都能执行。因此当用户输入值不符合网页地址时，用户输入的网页地址不符合输入网站地址的用户输入"$url"，因此会和接下来的子女卡片进行匹配。
@@ -227,7 +227,7 @@ PlayChat以聊天机器人用户的问题和聊天机器人的回答为基本单
 ### 保存变量
 如果要进行网站爬虫，必须要把用户输入的网站地址和选择器保存起来。为了将用户输入的特定值保存起来，就需要用到回答前执行的函数。
 
-按照以下步骤创建回答前执行的函数(saveUrl)。
+按照以下步骤创建回答前执行的函数(saveUrl)。    
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/21.png)
 1. 双击输入网站地址卡片来打开输入网站地址卡片的修改窗口。
 2. 在回答前执行的函数中输入"saveUrl"后点击添加。
@@ -286,7 +286,7 @@ PlayChat以聊天机器人用户的问题和聊天机器人的回答为基本单
 url : +context.session.url+
 selector : +context.session.selector+
 您要开始爬虫吗？
-3. 点击"保存"按钮。
+3. 点击"保存"按钮。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/22.png)
 
 +变量+是调用函数功能实现区中的变量的格式，在++之间加入要调用的变量名称。
@@ -295,7 +295,7 @@ selector : +context.session.selector+
 >1. 输入"爬虫"。
 >2. 输入想要进行爬虫的网页地址。
 >3. 输入想要爬取内容的选择器。
->4. 聊天机器人会回复url和选择器。
+>4. 聊天机器人会回复url和选择器。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/23.png)
 
 ### 进行爬虫
@@ -343,7 +343,7 @@ selector : +context.session.selector+
 >2. 输入想要进行爬虫的网站地址，以"https://"开头，并加上www.的地址。
 >3. 输入在想要进行爬虫的网站中选择的选择器。
 >4. 输入"开始"。
->5. 聊天机器人将会回复您之前选择的对应网站的元素内容。
+>5. 聊天机器人将会回复您之前选择的对应网站的元素内容。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/24.png)
 
 ### 完成

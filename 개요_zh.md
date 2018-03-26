@@ -109,8 +109,9 @@
 
 ### 开发
 #### 卡片
-在对话场景页面您可以看到对话场景是由长方形的盒子连接而成，这个长方形的盒子被称为**卡片**。一个**卡片**由基本的卡片名称，用户输入，聊天机器人回答组成。如果您双击卡片的话，页面右侧将出现卡片的修改窗口。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/25.png)
+在对话场景页面您可以看到对话场景是由长方形的盒子连接而成，这个长方形的盒子被称为**卡片**。一个**卡片**由基本的卡片名称，用户输入，聊天机器人回答组成。如果您双击卡片的话，页面右侧将出现卡片的修改窗口。  
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/10.png)  
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/11.png)  
 
  1. 卡片名称<br>
 **卡片名称**指的是这个卡片的名字，不能与其他卡片名称重复，因为它用来识别卡片。卡片名称主要用在对话流动控制的控制功能上。
@@ -132,7 +133,7 @@
 	* 当有用户输入时，光标就会移动。
 	* 光标的移动可以被看做对话流动。
 	* 对话流动（光标的移动）普通是从父母卡片像子女卡片移动。但是使用聊天机器人回答中的对话流动控制控制时，就可以实现直接跳到其他的对话。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/26.png)
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/10.png)
 
 7. 搜索，匹配和执行<br>
 * **搜索**是查找聊天机器人用户输入的值和当前卡片的子女卡片的"用户输入"是否一致的行为。例如聊天机器人用户输入了"您好"时，查找"用户输入"是"您好"的子女卡片被称为**搜索**。

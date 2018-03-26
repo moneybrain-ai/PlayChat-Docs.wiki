@@ -49,21 +49,21 @@
 
 您可以按照以下步骤来创建聊天机器人。
 
-1. 如果您还没有到“聊天机器人管理”页面，请打开Playchat后单击主页上的‘免费开始’按钮。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/3.png)![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/4.png)
-2. 在"聊天机器人管理"页面点击创建新机器人按钮。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/5.png)
-3. 请选择空白机器人，功能指南机器人，业种别机器人中的一种来创建聊天机器人。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/6.png)
-4. 在“创建聊天机器人”页面中输入名称，说明，头像，语言来创建新的聊天机器人。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/7.png)
-	- 名称 : 不可与Playchat中的其他聊天机器人名重复的唯一名称，可用来识别聊天机器人，是其他人可以看到的部分。字数限制在30字以内。
+1. 如果您还没有到“聊天机器人管理”页面，请打开Playchat后单击主页上的‘免费开始’按钮。  
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png)![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/2.png)
+2. 在"聊天机器人管理"页面点击创建新机器人按钮。  
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/3.png)
+3. 请选择空白机器人，功能指南机器人，业种别机器人中的一种来创建聊天机器人。  
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/4.png)
+4. 在“创建聊天机器人”页面中输入名称，说明，头像，语言来创建新的聊天机器人。  
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/5.png)
+    - 名称 : 不可与Playchat中的其他聊天机器人名重复的唯一名称，可用来识别聊天机器人，是其他人可以看到的部分。字数限制在30字以内。
     - 说明 : 填写聊天机器人的简要说明。字数限制在100字以内。
     - 头像 : 上传聊天机器人的头像。是向Playchat的其他用户展示的头像。
     - 语言 : 请从英语，中文，韩语中选择聊天机器人的语言环境。
 
-生成的聊天机器人后会以卡片的形式出现在聊天机器人管理画面。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/8.png)
+生成的聊天机器人后会以卡片的形式出现在聊天机器人管理画面。  
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/6.png)
 >注意事项
 >* 分类 - 可以从空白机器人，功能指南机器人，业种别机器人等三种机器人中选择一种来创建聊天机器人。
 >   * 空白机器人
@@ -75,8 +75,9 @@
 >* 个数限制 - 在Playchat上能无限次的制作聊天机器人，所以快来多多创建您的聊天机器人吧。
 
 ### 信息修改
-您如果想修改聊天机器人的姓名，说明，头像，语言等信息可以点击您想修改的聊天机器人卡片的右上角的按钮，然后在下拉菜单中点击选择修改。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/16.png)
+您如果想修改聊天机器人的姓名，说明，头像，语言等信息可以点击您想修改的聊天机器人卡片的右上角的按钮，然后在下拉菜单中点击选择修改。  
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/7.png)   
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/8.png)  
 1. 基本信息<br>
 可以修改聊天机器人的姓名，说明，头像，语言等信息。
 

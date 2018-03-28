@@ -50,7 +50,7 @@
 您可以按照以下步骤来创建聊天机器人。
 
 1. 如果您还没有到“聊天机器人管理”页面，请打开Playchat后单击主页上的‘免费开始’按钮。    
-<a href="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png" target="_blank"><img 
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/1.png" target="_blank"><img 
 src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png" /></a>  
 
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png)    

@@ -52,7 +52,7 @@
 1. 如果您还没有到“聊天机器人管理”页面，请打开Playchat后单击主页上的‘免费开始’按钮。    
 <a href="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png"/></a>  
 
-[![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png)](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png)  
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png){:target="_blank"}   
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/2.png)  
 2. 在"聊天机器人管理"页面点击创建新机器人按钮。  
 ![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/3.png)

@@ -133,7 +133,7 @@
 	* 当有用户输入时，光标就会移动。
 	* 光标的移动可以被看做对话流动。
 	* 对话流动（光标的移动）普通是从父母卡片像子女卡片移动。但是使用聊天机器人回答中的对话流动控制控制时，就可以实现直接跳到其他的对话。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/10.png)
+![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/12.png)  
 
 7. 搜索，匹配和执行<br>
 * **搜索**是查找聊天机器人用户输入的值和当前卡片的子女卡片的"用户输入"是否一致的行为。例如聊天机器人用户输入了"您好"时，查找"用户输入"是"您好"的子女卡片被称为**搜索**。

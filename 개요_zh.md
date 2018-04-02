@@ -187,13 +187,16 @@
 #### 用户输入
 1. 用户输入的构成<br>
 用户输入的基本模式是关键字。用户输入也可以由关键字，意图，实体，正则表达式，关键字，意图，实体，正则表达式，样式，条件句等多种组合构成。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/29.png)
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/16.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/16.png" title="클릭"/></a>  
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/17.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/17.png" title="클릭"/></a>  
+
+
 
 * 关键字(Keyword)
 	* 用户输入的基本模式是关键字方式。
 	* **关键字方式**是在用户输入中保存**关键字**，当聊天机器人用户输入相应内容后执行相应卡片的方式。例如，如果在用户输入中输入的关键字是"夏天 上衣 棉"，用户输入相应的所有关键字(夏天 上衣 棉)时当前卡片才会执行。举其他例子的话当用户输入中输入的关键字是"夏天"，"上衣"，"棉"，用户只要输入其中任何一个关键字(夏天，上衣，棉)就可以执行当前卡片。
 	* 关键字方式可能更适用**按钮型聊天机器人**这样比较简单的聊天机器人，而不太适合对话型聊天机器人或者高度化聊天机器人。例如,聊天机器人用户输入"请给我一件棉料的夏天的上衣"的话，当前聊天机器人可能就听不懂了。所以在多种表示方法被处理成同一种意义的情况，请使用**意图**而不是关键字。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/30.png)
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/18.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/18.png" title="클릭"/></a>  
 
 	> 按钮型聊天机器人适用关键字! 对话型聊天机器人适用意图!
 
@@ -202,7 +205,7 @@
 	* "查找上衣"和"搜索上衣"可以说是有着相同的意图，这时，两个句子可以用同一个意图来处理。因此当用户输入中输入意图，**拥有同一个意图的多个句子**就能够被一起处理了。例如，在上面的用户输入中创建一个搜索意图包含两个句子，这两个句子能被同一个意图处理。
 	* 您可以通过查看左侧导航栏中的管理->打开意图便可以制作意图。或者是通过在卡片里的用户输入中输入'#'会出现选择意图或者增加新的意图的**输入指南**。
 	* 请记住句子和意图之间**不是一对一**的，即，一个句子可以有几个不同的意图。例如，对于"我想要这个外套"的情况，它可以是搜索意图，也可以是购买意图。所以怎样的句子有着怎样的意图会随着对话的逻辑而变化。聊天机器人开发者应该要考虑意图的一贯性。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/31.png)
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/19.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/19.png" title="클릭"/></a>  
 
 	> 让我们将多个句子通过一个意图来进行处理吧！
 	* 如果在用户输入中将"@上衣"实体和"#搜索"意图写成AND条件时，当输入包含上衣实体又有着搜索意图的句子时，当前卡片就会执行。也就是说，一张卡片可以同时处理"我想找半袖"，"给我找半袖"，"找半袖"等多种表达。

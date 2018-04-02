@@ -50,21 +50,21 @@
 您可以按照以下步骤来创建聊天机器人。
 
 1. 如果您还没有到“聊天机器人管理”页面，请打开Playchat后单击主页上的‘免费开始’按钮。    
-<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/1.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png"/></a>  
-<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/2.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/2.png"/></a>   
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/1.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/1.png" title="클릭"/></a>    
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/2.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/2.png" title="클릭"/></a>     
 2. 在"聊天机器人管理"页面点击创建新机器人按钮。  
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/3.png)
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/3.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/3.png" title="클릭"/></a>  
 3. 请选择空白机器人，功能指南机器人，业种别机器人中的一种来创建聊天机器人。  
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/4.png)
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/4.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/4.png" title="클릭"/></a>  
 4. 在“创建聊天机器人”页面中输入名称，说明，头像，语言来创建新的聊天机器人。  
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/5.png)
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/5.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/5.png" title="클릭"/></a>  
     - 名称 : 不可与Playchat中的其他聊天机器人名重复的唯一名称，可用来识别聊天机器人，是其他人可以看到的部分。字数限制在30字以内。
     - 说明 : 填写聊天机器人的简要说明。字数限制在100字以内。
     - 头像 : 上传聊天机器人的头像。是向Playchat的其他用户展示的头像。
     - 语言 : 请从英语，中文，韩语中选择聊天机器人的语言环境。
 
 生成的聊天机器人后会以卡片的形式出现在聊天机器人管理画面。  
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/6.png)
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/6.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/6.png" title="클릭"/></a>  
 >注意事项
 >* 分类 - 可以从空白机器人，功能指南机器人，业种别机器人等三种机器人中选择一种来创建聊天机器人。
 >   * 空白机器人
@@ -77,8 +77,8 @@
 
 ### 信息修改
 您如果想修改聊天机器人的姓名，说明，头像，语言等信息可以点击您想修改的聊天机器人卡片的右上角的按钮，然后在下拉菜单中点击选择修改。  
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/7.png)   
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/8.png)  
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/7.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/7.png" title="클릭"/></a>  
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/8.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/8.png" title="클릭"/></a>  
 1. 基本信息<br>
 可以修改聊天机器人的姓名，说明，头像，语言等信息。
 
@@ -94,8 +94,7 @@
 您可以通过聊天机器人卡片右上角的下拉菜单中的分享按钮将聊天机器人分享给他人。
 *	想要分享聊天机器人的话，可以通过添加会员（已经在playchat上注册过的用户）的邮箱地址或者用户的姓名来进行分享。
 *	可以设置是只读权限，还是可读/可修改模式。  
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/9.png)  
-
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/9.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/9.png" title="클릭"/></a>  
 ### 复制
 您可以通过聊天机器人卡片右上角的下拉菜单中的复制按钮对聊天机器人进行克隆。
 * 对聊天机器人进行复制时，包含聊天聊天机器人的实体，意图和回答前执行的函数一并被复制过去。
@@ -110,8 +109,8 @@
 ### 开发
 #### 卡片
 在对话场景页面您可以看到对话场景是由长方形的盒子连接而成，这个长方形的盒子被称为**卡片**。一个**卡片**由基本的卡片名称，用户输入，聊天机器人回答组成。如果您双击卡片的话，页面右侧将出现卡片的修改窗口。  
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/10.png)  
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/11.png)  
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/10.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/10.png" title="클릭"/></a>  
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/11.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/11.png" title="클릭"/></a>  
 
  1. 卡片名称<br>
 **卡片名称**指的是这个卡片的名字，不能与其他卡片名称重复，因为它用来识别卡片。卡片名称主要用在对话流动控制的控制功能上。
@@ -133,7 +132,7 @@
 	* 当有用户输入时，光标就会移动。
 	* 光标的移动可以被看做对话流动。
 	* 对话流动（光标的移动）普通是从父母卡片像子女卡片移动。但是使用聊天机器人回答中的对话流动控制控制时，就可以实现直接跳到其他的对话。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/12.png)  
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/12.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/12.png" title="클릭"/></a>  
 
 7. 搜索，匹配和执行<br>
 * **搜索**是查找聊天机器人用户输入的值和当前卡片的子女卡片的"用户输入"是否一致的行为。例如聊天机器人用户输入了"您好"时，查找"用户输入"是"您好"的子女卡片被称为**搜索**。
@@ -142,7 +141,7 @@
 * **匹配**是找到符合聊天机器人用户输入值的子女卡片。例如聊天机器人用户输入"您好"时，找到了"用户输入"是"您好"的子女卡片时被称为**匹配成功**。
 * **执行**是聊天机器人用户的输入值和特定的卡片的用户输入匹配成功，然后聊天机器人进行回答。例如聊天机器人用户输入"您好"时，匹配成功的"用户输入"是"您好"的卡片会回答"聊天机器人回答"，这个卡片就被**执行成功**了。
 	*	执行这了这个匹配的卡片后，光标会移动到这个卡片然后开始继续等待用户输入。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/13.png)
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/13.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/13.png" title="클릭"/></a>  
 
 8. 对话流动<br>  
 **对话流动**表示"聊天机器人用户输入" -> "搜索" -> "执行"的整个过程。

@@ -180,7 +180,9 @@
 生成和当前卡片作为兄弟卡片并和当前卡片完全相同的卡片。
 * 删除
 删除当前卡片。
-![image](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/28.png)
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/14.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/14.png" title="클릭"/></a>  
+<a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image_zh/15.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image_zh/15.png" title="클릭"/></a>  
+
 
 #### 用户输入
 1. 用户输入的构成<br>

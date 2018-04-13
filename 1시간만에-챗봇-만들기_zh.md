@@ -42,7 +42,7 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 
 对话场景是由用户输入和聊天机器人回答组成的卡片组成。使用高级模式的时候，卡片可以添加回答前执行的函数。
 
-按照以下步骤创建卡片。
+按照以下步骤创建卡片。  
 [![Watch the video](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/video/playyoutube1.png)](https://youtu.be/44QP-8ooqto)
 
 1. 从页面左侧菜单中选择"开发"->"对话场景"。
@@ -71,7 +71,7 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 
 ### 创建一个爬虫场景
 
-对话场景时卡片的集合。像在开始卡片添加爬虫开始卡片一样，可以为特定的卡片添加子女卡片或兄弟卡片。当很多个卡片被连接在一起就形成了一个树状图，这样被连接在一起的卡片们被称为对话场景。
+对话场景时卡片的集合。像在开始卡片添加爬虫开始卡片一样，可以为特定的卡片添加子女卡片或兄弟卡片。当很多个卡片被连接在一起就形成了一个树状图，这样被连接在一起的卡片们被称为对话场景。  
 [![Watch the video](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/video/playyoutube1.png)](https://youtu.be/lwenTu4GezA)          
 
 > 为什么需要使用对话场景?
@@ -87,7 +87,7 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 
 
 
-按照以下步骤创建爬虫场景。
+按照以下步骤创建爬虫场景。  
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/17.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/17.png" title="클릭"/></a>  
 1. 创建一个爬虫开始卡片的子女卡片"输入网站地址"卡片。
 	* 卡片名称 - 输入网站地址
@@ -115,7 +115,7 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 >1. 开始爬虫 - 输入"开始爬虫"时，聊天机器人会回复让用户输入想要爬的网页地址。
 >2. 输入网页地址 - 正确输入网页地址时，聊天机器人会回复让用户输入网页的选择器。
 >3. 输入选择器 - 输入了选择器时，聊天机器人会问用户是否进行爬虫。
->4. 进行爬虫 - 当输入"开始"时，聊天机器人会回复给用户爬虫结果。
+>4. 进行爬虫 - 当输入"开始"时，聊天机器人会回复给用户爬虫结果。  
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/18.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/18.png" title="클릭"/></a>  
 
 现在基本上完成了能实现爬虫功能的对话场景，那么接下来让我们一起去看看当用户输入的网页地址不正确时，让用户重新输入的方法。
@@ -130,14 +130,14 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 	*	用户输入 - if(true)
 	*	聊天机器人回答 - 请重新输入正确格式的网站地址。
 2. 在聊天机器人回答中选择控制对话流动 -> 再次提问。
-3. 点击"保存"按钮。
+3. 点击"保存"按钮。  
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/19.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/19.png" title="클릭"/></a>  
 
 卡片的执行是从最上面的子女卡片开始依次往下判断是否匹配的，因此当用户输入的值和最上面的子女卡片的用户输入值不匹配时，就开始判断下一个子女卡片是否匹配。重新输入网页地址卡片的用户输入是if(true)，所以无论用户输入是什么这个卡片都能执行。因此当用户输入值不符合网页地址时，用户输入的网页地址不符合输入网站地址的用户输入"$url"，因此会和接下来的子女卡片进行匹配。
 当重新输入网站地址卡片执行时，聊天机器人回答"请重新输入正确格式的网站地址。"。这时，由于控制对话流动是被设置成再次提问的，所以对话走会回到重新输入网站地址卡片的父母卡片处。只有当用户输入的网站地址正确时，才会执行输入网站地址，若输入人的网站地址不正确就会执行重新输入网络地址卡片。
 
 > 测试
-在测试对话窗口根据对话场景图和聊天机器人试着对话一下，再输入了"爬虫"以后，输入一个格式不正确的网站地址，然后重新输入正确的网站地址。
+在测试对话窗口根据对话场景图和聊天机器人试着对话一下，再输入了"爬虫"以后，输入一个格式不正确的网站地址，然后重新输入正确的网站地址。  
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/20.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/20.png" title="클릭"/></a>  
 
 
@@ -147,13 +147,13 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 
 
 ## 回答前执行的函数的应用
-回答前执行的函数是在需要用到外部服务器支援(网站信息，天气信息，电影信息等)时用到，或者是需要用到代码编程部分时会用到。例如，为了让聊天机器人可以进行网站爬虫，需要收集到相应的网站地址和选择器。下面让我们试着去实现这个功能。
+回答前执行的函数是在需要用到外部服务器支援(网站信息，天气信息，电影信息等)时用到，或者是需要用到代码编程部分时会用到。例如，为了让聊天机器人可以进行网站爬虫，需要收集到相应的网站地址和选择器。下面让我们试着去实现这个功能。  
 [![Watch the video](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/video/playyoutube1.png)](https://youtu.be/os-xEqSxn9w)
 
 ### 保存变量
 如果要进行网站爬虫，必须要把用户输入的网站地址和选择器保存起来。为了将用户输入的特定值保存起来，就需要用到回答前执行的函数。
 
-按照以下步骤创建回答前执行的函数(saveUrl)。
+按照以下步骤创建回答前执行的函数(saveUrl)。  
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/21.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/21.png" title="클릭"/></a>  
 1. 双击输入网站地址卡片来打开输入网站地址卡片的修改窗口。
 2. 在回答前执行的函数中输入"saveUrl"后点击添加。
@@ -204,7 +204,7 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 >    * 将鼠标移动到被标识的地方然后右击鼠标选择"复制"-> "复制选择器"后，选择的元素的选择器(Selector)就被复制好了。
 
 ### 使用保存过的变量
-现在我们将在聊天机器人回答中使用存储在`context.session.url`和`context.session.selector`中的变数量。
+现在我们将在聊天机器人回答中使用存储在`context.session.url`和`context.session.selector`中的变数量。  
 [![Watch the video](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/video/playyoutube1.png)](https://youtu.be/WX-4EMZ_61A)            
 
 按照下面的步骤来修改"输入选择器"卡片。
@@ -221,11 +221,11 @@ selector : +context.session.selector+
 >1. 输入"爬虫"。
 >2. 输入想要进行爬虫的网页地址。
 >3. 输入想要爬取内容的选择器。
->4. 聊天机器人会回复url和选择器。
+>4. 聊天机器人会回复url和选择器。  
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/23.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/23.png" title="클릭"/></a>  
 
 ### 进行爬虫
-现在我们来创建一个使用从用户处收集来的网站地址(url)和选择器来进行爬虫的回答前执行的函数。
+现在我们来创建一个使用从用户处收集来的网站地址(url)和选择器来进行爬虫的回答前执行的函数。  
 [![Watch the video](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/video/playyoutube1.png)](https://youtu.be/QLcXH2Vn7Wg)
 
 按照以下步骤修改进行爬虫卡片。
@@ -270,7 +270,7 @@ selector : +context.session.selector+
 >2. 输入想要进行爬虫的网站地址，以"https://"开头，并加上www.的地址。
 >3. 输入在想要进行爬虫的网站中选择的选择器。
 >4. 输入"开始"。
->5. 聊天机器人将会回复您之前选择的对应网站的元素内容。
+>5. 聊天机器人将会回复您之前选择的对应网站的元素内容。  
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/24.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/24.png" title="클릭"/></a>  
 
 ### 完成

@@ -11,7 +11,7 @@
 	* [进行爬虫](#进行爬虫)
 
 ## 您想做什么样的聊天机器人？
-PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的回答，通过这样的方式来进行连续性的对话。在PlayChat上制作聊天机器人主要可以通过2种方法。
+PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的回答，通过这样的方式来进行连续性的对话。在PlayChat上制作聊天机器人主要可以通过2种方法。  
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/9.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/9.png" title="클릭"/></a>  
 
 ### 对话场景

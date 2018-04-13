@@ -121,7 +121,7 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 现在基本上完成了能实现爬虫功能的对话场景，那么接下来让我们一起去看看当用户输入的网页地址不正确时，让用户重新输入的方法。
 
 ###  制作一个再次提问卡片
-在"输入网站地址"卡片的用户输入中使用"$url"形式来接收网站地址，但是当用户输入的网页地址不是正确时，将会回复"对不起，我不是很理解您说的话"。如果想让聊天机器人更自然的提醒用户重新输入，那么就需要让用户重新输入的功能。
+在"输入网站地址"卡片的用户输入中使用"$url"形式来接收网站地址，但是当用户输入的网页地址不是正确时，将会回复"对不起，我不是很理解您说的话"。如果想让聊天机器人更自然的提醒用户重新输入，那么就需要让用户重新输入的功能。  
 [![Watch the video](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/video/playyoutube1.png)](https://youtu.be/K_VSr11x8o4)            
 
 按照以下的步骤创建一个让用户重新输入网站地址的卡片。
@@ -130,14 +130,14 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 	*	用户输入 - if(true)
 	*	聊天机器人回答 - 请重新输入正确格式的网站地址。
 2. 在聊天机器人回答中选择控制对话流动 -> 再次提问。
-3. 点击"保存"按钮。  
+3. 点击"保存"按钮。    
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/19.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/19.png" title="클릭"/></a>  
 
 卡片的执行是从最上面的子女卡片开始依次往下判断是否匹配的，因此当用户输入的值和最上面的子女卡片的用户输入值不匹配时，就开始判断下一个子女卡片是否匹配。重新输入网页地址卡片的用户输入是if(true)，所以无论用户输入是什么这个卡片都能执行。因此当用户输入值不符合网页地址时，用户输入的网页地址不符合输入网站地址的用户输入"$url"，因此会和接下来的子女卡片进行匹配。
 当重新输入网站地址卡片执行时，聊天机器人回答"请重新输入正确格式的网站地址。"。这时，由于控制对话流动是被设置成再次提问的，所以对话走会回到重新输入网站地址卡片的父母卡片处。只有当用户输入的网站地址正确时，才会执行输入网站地址，若输入人的网站地址不正确就会执行重新输入网络地址卡片。
 
 > 测试
-在测试对话窗口根据对话场景图和聊天机器人试着对话一下，再输入了"爬虫"以后，输入一个格式不正确的网站地址，然后重新输入正确的网站地址。  
+在测试对话窗口根据对话场景图和聊天机器人试着对话一下，再输入了"爬虫"以后，输入一个格式不正确的网站地址，然后重新输入正确的网站地址。    
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/20.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/20.png" title="클릭"/></a>  
 
 
@@ -153,7 +153,7 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 ### 保存变量
 如果要进行网站爬虫，必须要把用户输入的网站地址和选择器保存起来。为了将用户输入的特定值保存起来，就需要用到回答前执行的函数。
 
-按照以下步骤创建回答前执行的函数(saveUrl)。  
+按照以下步骤创建回答前执行的函数(saveUrl)。    
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/21.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/21.png" title="클릭"/></a>  
 1. 双击输入网站地址卡片来打开输入网站地址卡片的修改窗口。
 2. 在回答前执行的函数中输入"saveUrl"后点击添加。
@@ -204,7 +204,7 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 >    * 将鼠标移动到被标识的地方然后右击鼠标选择"复制"-> "复制选择器"后，选择的元素的选择器(Selector)就被复制好了。
 
 ### 使用保存过的变量
-现在我们将在聊天机器人回答中使用存储在`context.session.url`和`context.session.selector`中的变数量。  
+现在我们将在聊天机器人回答中使用存储在`context.session.url`和`context.session.selector`中的变数量。    
 [![Watch the video](https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/video/playyoutube1.png)](https://youtu.be/WX-4EMZ_61A)            
 
 按照下面的步骤来修改"输入选择器"卡片。
@@ -213,7 +213,7 @@ PlayChat对话的基本单位是一个用户的问题和一个聊天机器人的
 url : +context.session.url+
 selector : +context.session.selector+
 您要开始爬虫吗？
-3. 点击"保存"按钮。
+3. 点击"保存"按钮。  
 <a href="https://raw.githubusercontent.com/moneybrain-ai/PlayChat-Docs/master/start_image/22.png" target="_blank"><img src="https://github.com/moneybrain-ai/PlayChat-Docs/blob/master/start_image/22.png" title="클릭"/></a>  
 +变量+是调用函数功能实现区中的变量的格式，在++之间加入要调用的变量名称。
 
